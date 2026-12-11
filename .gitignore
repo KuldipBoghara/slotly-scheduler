@@ -1,0 +1,17 @@
+# Task brief and working notes (kept local)
+task detail/
+
+# Dependencies and builds
+node_modules/
+dist/
+
+# Local environment
+.env
+*.local
+
+# Logs and OS / editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
